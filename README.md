@@ -1,8 +1,13 @@
-# DevMatch — Premium Developer Opportunity Platform
+# DevMatch — Explainable Developer Role Discovery & Match Lens
 
-DevMatch is a premium, candidate-centric developer career discovery platform built as a frontend engineering take-home assignment. It focuses on transparent, explainable developer role matching and direct qualitative feedback.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-devmatch--rose.vercel.app-black.svg?logo=vercel)](https://devmatch-rose.vercel.app)
+[![React](https://img.shields.io/badge/React-19-61dafb.svg?logo=react)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178c6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-Build-646CFF.svg?logo=vite&logoColor=white)](https://vitejs.dev/)
 
-> **Note on Submission Scope**: This repository implements **PART 2 ONLY** of the Acdyon Technologies Frontend Challenge: The Premium Home Page and Interactive Match Lens dashboard. No scrapers, indexers, or Part 1 features are included.
+DevMatch is a candidate-centric developer career discovery platform focused on transparent, deterministic skill-to-role evaluation (`Match Lens`) and actionable qualitative readiness feedback.
+
+> **Live Deployment:** [https://devmatch-rose.vercel.app](https://devmatch-rose.vercel.app)
 
 ---
 
